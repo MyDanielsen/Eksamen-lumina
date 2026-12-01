@@ -5,9 +5,9 @@
 }
 
 :root{
-    --tekst: rgb(177, 145, 95);
-    --background: #ede3dd;
-    --dark-background: #b49c8d;
+    --tekst: #144471;
+    --background: #F7F7F5;
+    --dark-background: #B9D0DF;
 
 }
 
@@ -82,7 +82,8 @@ article{
 
 .hero-btn{
     display: inline-block;
-    background-color: #d4a5a5;
+    --dark-background: #B9D0DF;
+    background-color: #;
     color: white;
     padding: 14px 32px;
     border-radius: 30px;
@@ -92,7 +93,8 @@ article{
 }
 
 .hero-btn:hover{
-    background-color: #c48f8f;
+    --dark-background: #B9D0DF;
+    background-color: #;
 }
 
 

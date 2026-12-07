@@ -8,7 +8,7 @@
   box-sizing: border-box;
 }
 
-:{
+:root{
     /* Skrifttyper */
 --font-heading: 'Impact', sans-serif;
 --font-body: 'Poppins', sans-serif;
@@ -65,17 +65,30 @@
 
 }
 
+/* Bølge baggrund */
+main {
+    background-image: url("../images/bølge.svg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
 
 body{
-    background-color: var(--background);
+    background-color: var(--beige);
 }
 
-nav {
-    top: 0;
+/*flexbox der samler logo og nav ikoner*/
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: var(--spacing-sm);
+    background-color: var(--grey);
 }
 
-nav a img{
-    height: 100px;
+/*logo størrelse*/
+.navigation >a img{
+    height: 80px;
     width: auto;
 }
 
@@ -83,25 +96,34 @@ article{
     font-size: 1.5rem;
 }
 
+/*øverste header*/
+
 .flexdemo{
     display: flex;
-    justify-content: center;
-    gap: 75px;
-    padding: 0 40px;
-    background-color: var(--dark-background);
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-sm) var(--spacing-2xl);
+    background-color: var(--beige);
+}
+
+.flexdemo article{
+    font-family: var(--font-body);
+    font-weight: var(--font-bold);
+    font-size: 16px;
+    color: var(--black);
 }
 
 .ikoner {
-  position: absolute;
-  top: 60px;
-  right: 20px;
-  display: flex;
-  gap: 12px;
+display: flex;
+align-items: center;
+gap: var(--spacing-xs);
 }
 
 .ikoner img{
-  width: 50px;
-  height: 50px;
+  width: 40px;
+  height: 40px;
+  object-fit:contain;
 }
 
 .hero{

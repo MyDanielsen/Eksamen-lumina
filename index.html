@@ -54,8 +54,14 @@
 
 </nav>
 
+<!--Alle fire variationer samlet til animering-->
 <div class="hero">
-<img src="images/a349b2d1-0361-4ff4-8ed1-50200d45c96a.png">
+<div class="hero-images">
+    <img src="images/white-front.PNG" alt="Moonlight White">
+    <img src="images/lavender-front.PNG" alt="Lavender Mist">
+    <img src="images/green-front.PNG" alt="Sage Green">
+    <img src="images/rose-front.PNG" alt="Dusty Rose">
+</div>
 <div class="hero-text">
     <h1>
         LUMINA ONE
@@ -71,31 +77,115 @@
 <!--indsætning af bølge baggrund-->
 <main>
 
+<!--Salgsikoner under hero--> 
 <div class="salgsikoner">
-
 <div class="fordel">
      <img src="images/batteri.png">
+     <P>OP TIL 18 TIMERS LEVETID</P>
 </div>
 <div class="fordel">
 <img src="images/vandafvisende.png">
+<P>VANDAFVISENDE</P>
 </div>
 <div class="fordel">
- <img src="images/bæredygtig.png">
+ <img src="images/baeredygtig.png">
+ <p>BÆREDYGTIG</p>
 </div>
 <div class="fordel">
  <img src="images/lyd.png">
+ <P>GOD LYDKVALITET</P>
 </div>
 </div>
 
+<!-- App-sektion med interaktivt produktvalg -->
 <div class="app">
-    <img src="images/højtaler og app.png" class="højtalere">
-    <img src="images/telefon.png" class="telefon">
+
+    <!-- Venstre side med højttaler og farvevalg -->
+    <div class="produktvalg">
+
+        <img src="images/dusty-rose.png"
+             class="højtalere"
+             id="produktbillede"
+             alt="Lumina One i Dusty Rose">
+
+        <p id="farvenavn" aria-live="polite">Dusty Rose</p>
+
+        <div class="farvevalg">
+
+            <button type="button" class="farve dusty-rose aktiv"
+                data-image="images/dusty-rose.png"
+                data-name="Dusty Rose"
+                aria-label="Dusty Rose"
+                aria-pressed="true">
+            </button>
+
+            <button type="button" class="farve lavender-mist"
+                data-image="images/Lavender-mist.png"
+                data-name="Lavender Mist"
+                aria-label="Lavender Mist"
+                aria-pressed="false">
+            </button>
+
+            <button type="button" class="farve sage-green"
+                data-image="images/Sage-green.png"
+                data-name="Sage Green"
+                aria-label="Sage Green"
+                aria-pressed="false">
+            </button>
+
+            <button type="button" class="farve moonlight-white"
+                data-image="images/moonlight-white..png"
+                data-name="Moonlight White"
+                aria-label="Moonlight White"
+                aria-pressed="false">
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Højre side med information om appen -->
+    <div class="app-info">
+
+        <div class="app-intro">
+            <h2>
+                Styr lyd, lys, forbindelser og meget mere med
+                <span>Lumina One</span> appen
+            </h2>
+
+            <img src="images/App.png"
+                 class="app-ikon"
+                 alt="Lumina appens ikon">
+        </div>
+
+        <p>
+            <strong><u>Meget mere</u></strong> end
+            <br>bare en højttaler
+        </p>
+
+        <img src="images/Telefoner.png"
+             class="telefon"
+             alt="Brugerfladen i Lumina One appen">
+
+    </div>
+
 </div>
+
+
+
+
+
+
 
 <h3>BRING YOUR SPEAKER IN STYLE</h3>
 <a href="#">
 <img src="images/taske.png" class="taske">
 </a>
+
+
+
+
+
+
 
 <a href="https://dk.trustpilot.com/">
 <img src="images/Trustpilot_Logo_(2022).svg.webp" class="trustpilot">
@@ -169,4 +259,5 @@
 </div>
     </div>
 </footer>
+<script src="js/js.js"></script>
 </body>

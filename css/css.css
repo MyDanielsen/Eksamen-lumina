@@ -108,11 +108,12 @@ article{
     background-color: var(--beige);
 }
 
-.flexdemo article{
+.flexdemo p{
     font-family: var(--font-body);
     font-weight: var(--font-bold);
     font-size: 16px;
     color: var(--black);
+    margin: 0;
 }
 
 .ikoner {
@@ -541,6 +542,11 @@ gap: var(--spacing-xs);
     margin: 0 auto var(--spacing-sm);
 }
 
+/* Fjerner standardmargin fra Trustpilot-overskriften */
+.trustpilot-overskrift {
+    margin: 0;
+}
+
 /* Vandret scrolling af anmeldelser */
 .tp-wrapper {
     display: flex;
@@ -675,7 +681,7 @@ footer {
 }
 
 /* Footerens overskrifter */
-.info h5 {
+.info h2 {
     font-size: 1.25rem;
     font-weight: var(--font-extrabold);
     margin: 0 0 var(--spacing-xs);

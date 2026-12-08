@@ -831,7 +831,7 @@ footer {
     }
 
     /* Placerer de tre budskaber oven på hinanden */
-    .flexdemo article {
+    .flexdemo p {
         grid-area: 1 / 1;
         font-size: 0.75rem;
         text-align: center;
@@ -840,15 +840,15 @@ footer {
     }
 
     /* Forsinker hvert budskab, så de vises efter hinanden */
-    .flexdemo article:nth-child(1) {
+    .flexdemo p:nth-child(1) {
         animation-delay: 0s;
     }
 
-    .flexdemo article:nth-child(2) {
+    .flexdemo p:nth-child(2) {
         animation-delay: 4s;
     }
 
-    .flexdemo article:nth-child(3) {
+    .flexdemo p:nth-child(3) {
         animation-delay: 8s;
     }
 
@@ -875,7 +875,7 @@ footer {
         gap: var(--spacing-xs);
     }
 
-    .flexdemo article {
+    .flexdemo p {
         grid-area: auto;
         animation: none;
         opacity: 1;

@@ -202,15 +202,12 @@
 </section>
 
 
-
-
 <!-- Trustpilot-sektion med vandret scrolling -->
 <section class="anmeldelser">
+<a href="https://dk.trustpilot.com/" target="_blank" rel="noopener noreferrer">
+    <img src="images/Trustpilot_Logo_(2022).svg.webp" class="trustpilot" alt="Trustpilot">
+</a>
 
-    <img src="images/Trustpilot_Logo_(2022).svg.webp"
-        class="trustpilot" alt="Trustpilot">
-
-    <p class="demo-note">Fiktive anmeldelser – eksamensprojekt</p>
 
     <!-- Container med anmeldelseskort -->
     <div class="tp-wrapper" tabindex="0"
@@ -275,52 +272,89 @@
     </div>
 </section>
 
+<!-- Automatisk scrollende billedgalleri -->
+<section class="billedgalleri" aria-label="Lumina One i hverdagen">
+
+    <div class="galleri-wrapper">
+        <div class="galleri-track">
+
+            <!-- Første række af billeder -->
+            <div class="galleri-raekke">
+                <img src="images/lilla-picnic.PNG" alt="Lilla højttaler til picnic">
+                <img src="images/green-socialt.PNG" alt="Grøn højttaler i socialt selskab">
+                <img src="images/rose-morgenmad.png" alt="Lyserød højttaler ved morgenbordet">
+                <img src="images/white-socialt.PNG" alt="Hvid højttaler i socialt selskab">
+                <img src="images/green-vandet.png" alt="Grøn højttaler ved vandet">
+                <img src="images/lavender-social.png" alt="Lilla højttaler i socialt selskab">
+                <img src="images/rose-stue.png" alt="Lyserød højttaler i stuen">
+                <img src="images/white-strand.png" alt="Hvid højttaler på stranden">
+            </div>
+
+            <!-- Identisk række, som skaber et uendeligt loop -->
+            <div class="galleri-raekke" aria-hidden="true">
+                <img src="images/lilla-picnic.PNG" alt="">
+                <img src="images/green-socialt.PNG" alt="">
+                <img src="images/rose-morgenmad.png" alt="">
+                <img src="images/white-socialt.PNG" alt="">
+                <img src="images/green-vandet.png" alt="">
+                <img src="images/lavender-social.png" alt="">
+                <img src="images/rose-stue.png" alt="">
+                <img src="images/white-strand.png" alt="">
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
 </main>
 
+
+<!--klassisk footer med info-->
 <footer>
     <div class="info">
 <div>
-    <h5>SHOP</h5>
+    <h5>KONTAKT OS</h5>
     <ul>
-<li>Højtaler</li>
-<li>strops</li>
-<li>Karabinhager</li>
-<li>Opladere</li>
-<li>Gavekort</li>
+<li><span>Telefon:</span> 30451245</li>
+<li><span>E-MAIL:</span> LUMINA@AUDIO.DK</li>
 </ul>
 </div>
 <div>
     <h5>KUNDESERVICE</h5>
 <ul>
-    <li>Levering</li>
-    <li>Kundersupport</li>
-    <li>Returnering</li>
-    <li>Voucher info</li>
-    <li>Ordre status</li>
-    <li>Click & collect</li>
+    <li>KUNDESUPPORT</li>
+    <li>LEVERING</li>
+    <li>ORDRE STATUS</li>
+    <li>RETURNERING</li>
 </ul>
 </div>
 <div>
     <h5>OM OS</h5>
 <ul>
-    <li>Menneskerne bag</li>
-    <li>Om Lumina Audio</li>
-    <li>Cookie Politik</li>
-    <li>Salgsbetingelser</li>
-    <li>Nyhedsbrev</li>
-    <li>Bæredygtighed</li>
-</ul>
-</div>
-<div>
-    <h5>KONTAKT OS</h5>
-<ul>
-    <li>Tlf: 30451245</li>
-    <li>Mail: Lumina@audio.dk</li>
-    <li>Butik: Rosenkrantzgade 17, 8000 Aarhus</li>
-    <li>Man-Fre 10:00-17:00</li>
+    <li>OM LUMINA AUDIO</li>
+    <li>MENNESKERNE BAG</li>
+    <li>BÆREDYGTIGHED</li>
+    <li>NYHEDSBREV</li>
 </ul>
 </div>
     </div>
+
+<!-- Sociale medie-ikoner -->
+<div class="sociale-medier">
+    <a href="https://www.facebook.com/">
+        <img src="images/facebook.png" alt="Facebook">
+    </a>
+
+    <a href="https://www.instagram.com/">
+        <img src="images/instagram.png" alt="Instagram">
+    </a>
+
+    <a href="https://www.tiktok.com/">
+        <img src="images/tiktok.png" alt="TikTok">
+    </a>
+</div>
+
 </footer>
 <script src="js/js.js"></script>
 </body>

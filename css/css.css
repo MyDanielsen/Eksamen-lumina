@@ -541,13 +541,6 @@ gap: var(--spacing-xs);
     margin: 0 auto var(--spacing-sm);
 }
 
-/* Markering af anmeldelser */
-.demo-note {
-    text-align: center;
-    font-size: 0.75rem;
-    margin-bottom: var(--spacing-sm);
-}
-
 /* Vandret scrolling af anmeldelser */
 .tp-wrapper {
     display: flex;
@@ -605,31 +598,141 @@ gap: var(--spacing-xs);
     }
 }
 
-footer{
-    background-color: var(--dark-background);
+/* Automatisk billedgalleri */
+.billedgalleri {
+    padding-bottom: var(--spacing-lg);
 }
 
-.info{
+/* Skjuler billeder uden for det synlige område */
+.galleri-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Samler de to identiske billedrækker og starter animationen */
+.galleri-track {
     display: flex;
-    justify-content: space-between;
-    gap: 4opx;
-    padding: 40px 60px;
+    width: max-content;
+    animation: galleri-scroll 40s linear infinite;
 }
 
-.info h5{
-    margin-bottom: 10px;
+/* Sikrer ens afstand mellem alle billeder */
+.galleri-raekke {
+    display: flex;
+    flex-shrink: 0;
+    gap: var(--spacing-sm);
+    padding-right: var(--spacing-sm);
 }
 
-h5{
-    font-size: 1.5rem;
+/* Ensartet billedstørrelse og afrundede hjørner */
+.galleri-raekke img {
+    display: block;
+    width: clamp(288px, 22vw, 480px);
+    aspect-ratio: 14 / 9;
+    object-fit: cover;
+    border-radius: var(--radius-md);
 }
 
-.info ul{
+/* Flytter billedrækken mod venstre i et uendeligt loop */
+@keyframes galleri-scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Respekterer brugerens præference for reduceret bevægelse */
+@media (prefers-reduced-motion: reduce) {
+    .galleri-track {
+        animation: none;
+    }
+
+    .galleri-wrapper {
+        overflow-x: auto;
+    }
+
+    .galleri-raekke[aria-hidden="true"] {
+        display: none;
+    }
+}
+
+/* Footerens baggrund og skrifttype */
+footer {
+    background-color: var(--beige);
+    font-family: var(--font-body);
+    padding: var(--spacing-lg) var(--spacing-2xl);
+    color: var(--black);
+}
+
+/* Fordeler informationen i tre lige brede kolonner */
+.info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-xl);
+}
+
+/* Footerens overskrifter */
+.info h5 {
+    font-size: 1.25rem;
+    font-weight: var(--font-extrabold);
+    margin: 0 0 var(--spacing-xs);
+}
+
+/* Fjerner punkttegn fra listerne */
+.info ul {
     list-style: none;
     padding: 0;
     margin: 0;
 }
 
-.info li{
-    margin-bottom: 6px;
+/* Styling af informationsteksten */
+.info li {
+    font-size: 1rem;
+    font-weight: var(--font-medium);
+    margin-bottom: var(--spacing-xs);
+}
+
+/* Fremhæver kontaktinformationens labels */
+.info span {
+    font-weight: var(--font-bold);
+}
+
+/* Placering af sociale medier */
+.sociale-medier {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-lg);
+}
+
+/* Størrelse på sociale medie-ikoner */
+.sociale-medier img {
+    display: block;
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+}
+
+/* Kompenserer for tom plads i ikonernes billedfiler */
+.sociale-medier img[src$="facebook.png"] {
+    transform: scale(1.6);
+}
+
+.sociale-medier img[src$="tiktok.png"] {
+    transform: scale(1.5);
+}
+
+/* Responsiv footer til mindre skærme */
+@media (max-width: 768px) {
+    footer {
+        padding: var(--spacing-md);
+    }
+
+    .info {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
 }
